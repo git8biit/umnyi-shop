@@ -1,0 +1,74 @@
+/*
+ * Дизайн-токены.
+ * Светлая тема — в :root, тёмная — в :root[data-theme='dark'].
+ * Тема переключается атрибутом на <html>, значения переменных подменяются.
+ */
+:root {
+  color-scheme: light;
+
+  --font-base: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+
+  --color-bg: #f6f6f6;
+
+  --color-brand: #00c4cf;
+  --color-brand-2: #2ab0e7;
+  --color-brand-soft: #e6f9fb;
+  --color-surface: #ffffff;
+  --color-text: #1c1e21;
+  --color-text-soft: #3d4148;
+  --color-muted: #6b7280;
+  --color-border: #dcdfe4;
+  --color-border-strong: #c4c9d1;
+
+  --color-accent: #1c5fd0;
+  --color-accent-hover: #17499f;
+  --color-accent-soft: #eaf1fd;
+  --color-on-accent: #ffffff;
+
+  --color-best: #eff8f1;
+  --color-best-border: #b9ddc4;
+  --color-success: #1a7f3c;
+  --color-warning: #b45309;
+
+  --color-media: #ffffff;
+  --color-price: #1f6fd0;
+  --color-skeleton-a: #eceef2;
+  --color-skeleton-b: #e1e5ea;
+  --color-overlay: rgba(28, 30, 33, 0.5);
+
+  --radius: 4px;
+  --container: 1200px;
+  --header-height: 60px;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-bg: #14161a;
+
+  --color-brand: #0b8f99;
+  --color-brand-2: #1d7fa8;
+  --color-brand-soft: #10333a;
+  --color-surface: #1c1f25;
+  --color-text: #e8eaee;
+  --color-text-soft: #c3c8d2;
+  --color-muted: #949cab;
+  --color-border: #2b303a;
+  --color-border-strong: #3b4250;
+
+  --color-accent: #6f8cff;
+  --color-accent-hover: #8aa2ff;
+  --color-accent-soft: #232a44;
+  --color-on-accent: #10131a;
+
+  --color-best: #1b2a22;
+  --color-best-border: #2f5a41;
+  --color-success: #5cc98d;
+  --color-warning: #e0a45a;
+
+  --color-media: #ffffff;
+  --color-price: #7ea2ff;
+  --color-skeleton-a: #232730;
+  --color-skeleton-b: #2b313b;
+  --color-overlay: rgba(0, 0, 0, 0.65);
+}

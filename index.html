@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <meta
+      name="description"
+      content="«Умный Шопинг» — интеллектуальный помощник для поиска и сравнения товаров: находим магазины, считаем доставку и рекомендуем лучший вариант."
+    />
+    <title>Умный Шопинг — поиск и сравнение товаров</title>
+
+    <!-- Тема применяется до отрисовки, чтобы страница не мигала белым -->
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('umnyi-shop:theme');
+          if (theme !== 'dark' && theme !== 'light') {
+            theme =
+              window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light';
+          }
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (error) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+
+    <link rel="stylesheet" href="css/tokens.css?v=20261245" />
+    <link rel="stylesheet" href="css/base.css?v=20261245" />
+    <link rel="stylesheet" href="css/layout.css?v=20261245" />
+    <link rel="stylesheet" href="css/components.css?v=20261245" />
+    <link rel="stylesheet" href="css/catalog.css?v=20261245" />
+    <link rel="stylesheet" href="css/pages.css?v=20261245" />
+    <link rel="stylesheet" href="css/chat.css?v=20261245">
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <!-- Данные и утилиты -->
+    <script src="js/data.js?v=20261245"></script>
+    <script src="js/format.js?v=20261245"></script>
+    <script src="js/products.js?v=20261245"></script>
+    <script src="js/catalog.js?v=20261245"></script>
+    <script src="js/store.js?v=20261245"></script>
+    <script src="js/api.js?v=20261245"></script>
+    <script src="js/live.js?v=20261245"></script>
+    <script src="js/theme.js?v=20261245"></script>
+    <script src="js/ui.js?v=20261245"></script>
+
+    <!-- Маршрутизация и обвязка -->
+    <script src="js/router.js?v=20261245"></script>
+    <script src="js/layout.js?v=20261245"></script>
+
+    <!-- Экраны -->
+    <script src="js/views/product.js?v=20261245"></script>
+    <script src="js/views/home.js?v=20261245"></script>
+    <script src="js/chats.js?v=20261245"></script>
+    <script src="js/views/chat.js?v=20261245"></script>
+    <script src="js/views/search.js?v=20261245"></script>
+    <script src="js/views/account.js?v=20261245"></script>
+    <script src="js/views/not-found.js?v=20261245"></script>
+    <script src="js/views/extra.js?v=20261245"></script>
+
+    <script src="js/notifications.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/app.js?v=20261245"></script>
+  </body>
+</html>
